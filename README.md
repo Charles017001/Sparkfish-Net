@@ -5,7 +5,7 @@
 <h1 align="center">Sparkfish-Net</h1>
 
 <p align="center">
-  Official NNUE evaluation network archive for the <strong>SparkFish</strong> UCI chess engine.
+NNUE evaluation network archive for the <strong>SparkFish</strong> UCI chess engine.
 </p>
 
 ## Overview
